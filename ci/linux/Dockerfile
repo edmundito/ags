@@ -1,3 +1,4 @@
+# Temporary commit: starts the workflow that publishes this image
 ARG FROM_DEBIAN=debian:latest
 ARG FROM_PLATFORM=$BUILDPLATFORM
 FROM --platform=$FROM_PLATFORM $FROM_DEBIAN
